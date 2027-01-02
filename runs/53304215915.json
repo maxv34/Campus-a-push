@@ -1,0 +1,22 @@
+{
+ "summary": {
+  "run_id": "gh-53304215915-1",
+  "mode": "scheduled",
+  "dry_run": false,
+  "started_at": "2027-01-02T13:31:57.976+00:00",
+  "finished_at": "2027-01-02T13:31:59.729+00:00",
+  "slot": "",
+  "generated": [],
+  "approved": [],
+  "rejected": [],
+  "published": [],
+  "drafts": [],
+  "updated": [],
+  "failures": [],
+  "notes": [
+   "publishing is disabled (publishing.enabled=false or BOT_PAUSED) - nothing to do"
+  ],
+  "needs_human": false
+ },
+ "articles": []
+}
